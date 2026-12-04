@@ -183,8 +183,8 @@ so it was not selected under the rule above.
 Requires **Python 3.13** (other 3.x versions may work but are untested).
 
 ```powershell
-git clone <your-repo-url>
-cd propvalue
+git clone https://github.com/DigitalEyeDev/PropValue.git
+cd PropValue
 python -m venv .venv
 .venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
