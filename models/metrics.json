@@ -1,0 +1,132 @@
+{
+  "selected": {
+    "model": "Random Forest",
+    "features": [
+      "location",
+      "area_type",
+      "total_sqft",
+      "bhk",
+      "bath"
+    ],
+    "target": "log(price)"
+  },
+  "selection_rule": "lowest 5-fold cross-validated MAE on the training set",
+  "training_rows": 9350,
+  "test_rows": 2386,
+  "test": {
+    "MAE": 34.523,
+    "RMSE": 106.117,
+    "R2": 0.514,
+    "median_pct_error": 16.297
+  },
+  "cross_validation": [
+    {
+      "model": "Random Forest",
+      "features": "4 features + area_type",
+      "target": "log(price)",
+      "MAE": 26.673,
+      "RMSE": 62.4,
+      "R2": 0.696,
+      "train_R2": 0.938
+    },
+    {
+      "model": "Random Forest",
+      "features": "4 features + area_type",
+      "target": "price",
+      "MAE": 27.131,
+      "RMSE": 62.662,
+      "R2": 0.69,
+      "train_R2": 0.949
+    },
+    {
+      "model": "Random Forest",
+      "features": "4 features",
+      "target": "log(price)",
+      "MAE": 27.966,
+      "RMSE": 65.62,
+      "R2": 0.664,
+      "train_R2": 0.919
+    },
+    {
+      "model": "Random Forest",
+      "features": "4 features",
+      "target": "price",
+      "MAE": 28.395,
+      "RMSE": 65.183,
+      "R2": 0.665,
+      "train_R2": 0.931
+    },
+    {
+      "model": "Linear Regression",
+      "features": "4 features + area_type",
+      "target": "log(price)",
+      "MAE": 28.403,
+      "RMSE": 68.087,
+      "R2": 0.639,
+      "train_R2": 0.642
+    },
+    {
+      "model": "Linear Regression",
+      "features": "4 features",
+      "target": "log(price)",
+      "MAE": 29.933,
+      "RMSE": 66.416,
+      "R2": 0.652,
+      "train_R2": 0.666
+    },
+    {
+      "model": "Decision Tree",
+      "features": "4 features + area_type",
+      "target": "log(price)",
+      "MAE": 29.95,
+      "RMSE": 69.568,
+      "R2": 0.623,
+      "train_R2": 0.805
+    },
+    {
+      "model": "Decision Tree",
+      "features": "4 features",
+      "target": "log(price)",
+      "MAE": 30.472,
+      "RMSE": 68.013,
+      "R2": 0.635,
+      "train_R2": 0.779
+    },
+    {
+      "model": "Decision Tree",
+      "features": "4 features + area_type",
+      "target": "price",
+      "MAE": 30.561,
+      "RMSE": 67.477,
+      "R2": 0.638,
+      "train_R2": 0.812
+    },
+    {
+      "model": "Linear Regression",
+      "features": "4 features + area_type",
+      "target": "price",
+      "MAE": 31.07,
+      "RMSE": 60.882,
+      "R2": 0.708,
+      "train_R2": 0.721
+    },
+    {
+      "model": "Decision Tree",
+      "features": "4 features",
+      "target": "price",
+      "MAE": 31.43,
+      "RMSE": 68.391,
+      "R2": 0.627,
+      "train_R2": 0.792
+    },
+    {
+      "model": "Linear Regression",
+      "features": "4 features",
+      "target": "price",
+      "MAE": 32.953,
+      "RMSE": 63.191,
+      "R2": 0.685,
+      "train_R2": 0.699
+    }
+  ]
+}

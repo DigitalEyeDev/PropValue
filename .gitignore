@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Dataset: download from Kaggle (see README), do not commit
+data/
